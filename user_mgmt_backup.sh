@@ -1,5 +1,4 @@
 #!/bin/bash
-# Advanced Linux User Management + Backup Automation
 
 LOGFILE="/var/log/user_mgmt.log"
 BACKUP_DIR="/backup"
