@@ -1,5 +1,4 @@
 #!/bin/bash
-# System Monitoring Script (Professional Edition)
 
 LOGFILE="$HOME/system_monitor.log"
 if [ ! -f "$LOGFILE" ]; then
@@ -40,7 +39,6 @@ EOF
 echo "$REPORT"
 log_action "$REPORT"
 
-# Email notification
 SUBJECT="📊 Linux System Health Report - $HOSTNAME"
 source "$(dirname "$0")/config.env"
 export REPORT_EMAIL
