@@ -1,5 +1,4 @@
 #!/bin/bash
-# Master Wrapper Script with Menu + Auto Setup
 
 LOGFILE="/var/log/user_mgmt.log"
 BACKUP_DIR="/backup"
@@ -17,7 +16,6 @@ if [ ! -d "$BACKUP_DIR" ]; then
   echo "Backup directory created at $BACKUP_DIR"
 fi
 
-# Menu loop
 while true; do
   echo "==============================="
   echo "   Linux Automation Suite Menu "
